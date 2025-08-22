@@ -1,0 +1,162 @@
+
+/* general style */
+ * {
+    margin: 0 ;
+    box-sizing: border-box ;
+ }
+ .container {
+    width: 80% ;
+    margin: auto;
+} 
+
+
+a {
+    text-decoration: none;
+    color: white;
+}
+/* start home section */
+.home {
+    background-image: url(../images/flat-lay.avif);
+    background-position: center;
+    height: 80vh;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+   justify-content: center;
+}
+
+
+
+.home .home_content {
+ text-align: center;
+}
+
+.home .home_content h3 {
+    color: white;
+    font-size: 24px ;
+    font-weight: 600;
+    margin: 0 0 10 ;
+    
+}
+.home .home_content h1 {
+    color: #ff305b;
+    font-size: 70px ;
+    font-weight: 700 ;
+    margin: 0 0 10px ;
+    
+
+}
+.home .home_content h4 {
+    color: white;
+    font-size: 20px ;
+    font-weight: 400;
+    margin: 0 0 10px ;
+}
+
+
+
+
+
+
+/* end home section  */
+
+/* start about section */
+
+.about {
+    margin: 60px 0 ;
+}
+
+.about .content {
+    display: flex;
+    gap: 30px;
+}
+.about  img {
+    width: 80%;
+}
+button{
+    color: #fff;
+    background-color: #ff305b;
+    margin-right: 15px;
+    margin-top: 10px;
+    padding: 10px 24px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s;
+    border: 1px solid #ff305b;
+}
+
+button:hover{
+    background-color: #fff;
+    color: #ff305b;
+}
+
+.services{
+    background-image: url(../images/premium_photo.jpeg);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    margin: 20px 0;
+    /* padding: 20px; */
+}
+
+.services .content{
+    background-color: rgba(0, 0, 0, 0.4);
+    padding: 20px;
+}
+.title{
+    text-align: center;
+    color: #ff305b;
+}
+
+.services .row{
+    display: flex;
+    gap: 30px;
+    margin: 20px 0;
+
+}
+
+.services .row .card {
+text-align: center;
+padding: 10px;
+transition: all 0.3s;
+}
+.services .row .card:hover {
+background-color: rgba(255, 255, 255, 0.5);
+border-radius: 10px;
+box-shadow: 0px 1px 10px #000;
+
+}
+
+.portfolio .cards {
+display: flex;
+gap: 30px;
+margin: 20px 0;
+}
+.portfolio .cards .card{
+padding: 10px;
+border-radius: 10px;
+background-color: bisque;
+
+}
+.portfolio .cards img{
+width: 100%;
+transition: all 0.5s;
+}
+.portfolio .cards .card:hover img{
+transform: scale(1.08);
+}
+
+.footer{
+    background-color: #3d3d3d;
+    text-align: center;
+    padding: 40px;
+    color: #fff;
+}
+
+.footer a {
+  color: #ff305b;
+}
+.footer a:hover {
+text-decoration: underline;
+}
